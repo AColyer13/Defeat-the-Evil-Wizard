@@ -24,7 +24,7 @@ Defeat the Wizard is a simple, turn-based text RPG. Pick a class, manage abiliti
 - Poisoned Blade: Wizard takes 3 ticks of 10–15 damage at the start of its turn.
 - Defensive Stance: Reduces the next incoming hit by 50% (one-time).
 - Channeling (Shadow Bolt): Wizard prepares to regenerate on the following turn.
-- Slow Recharge: Wizard restores a small amount of health automatically after its turn.
+- Slow Recharge: Wizard restores a small amount of health automatically after every turn.
 
 ======================================
 5) Code Layout (by section)
