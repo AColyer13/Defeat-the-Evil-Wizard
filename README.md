@@ -14,7 +14,7 @@ Defeat the Wizard is a simple, turn-based text RPG. Pick a class, manage abiliti
 ======================================
 - Player turn first, then the Wizard.
 - Each turn you choose: Attack, Special, or Heal.
-- The Wizard uses AI to pick abilities.
+- The Wizard uses its own logic to pick abilities.
 - After the Wizard acts, it slowly recharges a small amount of health.
 
 ======================================
@@ -44,9 +44,8 @@ These section headers in the code are formatted with equal-sign bars.
 
 5.2) VICTORY CHECK / TURN HANDLERS
 - check_victory_condition: Prints endgame stats, returns win/loss.
-- Helpers used by the battle loop.
 
-5.3) WIZARD AI
+5.3) WIZARD Logic
 - Health-aware decision making:
   - Finisher when player is low.
   - Survival (stun/heal) when wizard is low.
@@ -98,7 +97,8 @@ These section headers in the code are formatted with equal-sign bars.
   - Shadow Bolt (1): Heavy hit, then channel to heal next time.
   - Time Warp (1): Damage + stun.
   - Curse (2): Guaranteed low damage.
-  - Regenerate (3): Restores health; also has small slow recharge after acting.
+  - Regenerate (3): Restores health; 
+  - Small recharge of health after every round.
 
 ======================================
 8) Tips
