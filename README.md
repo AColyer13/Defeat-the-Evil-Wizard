@@ -59,7 +59,7 @@ These section headers in the code are formatted with equal-sign bars.
 - Applies the Wizard’s slow recharge after its turn.
 
 5.5) INPUT UTILITIES AND WALKTHROUGH
-- safe_input: Graceful handling of Ctrl+C / EOF.
+- safe_input: Graceful handling of input choices
 - print_walkthrough: Quick guide to classes and mechanics.
 
 5.6) PLAYER TURN
@@ -86,7 +86,7 @@ These section headers in the code are formatted with equal-sign bars.
   - Divine Strike (2): Strong holy damage.
   - Blessing of Healing (2): Strong self-heal.
 - Assassin:
-  - Backstab (2): Burst damage.
+  - Backstab (2): High damage.
   - Poisoned Blade (1): Hit + 3 poison ticks.
   - Smoke Bomb (1): Stun.
 - Shaman:
@@ -99,15 +99,6 @@ These section headers in the code are formatted with equal-sign bars.
   - Time Warp (1): Damage + stun.
   - Curse (2): Guaranteed low damage.
   - Regenerate (3): Restores health; also has small slow recharge after acting.
-
-======================================
-7) Uniformity Decisions Applied
-======================================
-- Wizard stats now use the base Character status display (stun/poison lines).
-- Wizard regenerate message shows health as current/max.
-- Time Warp message now explicitly notes the stun.
-- Removed redundant poison tick field in EvilWizard (base class already has it).
-- Fixed a stray “+” in a section divider for consistent headers.
 
 ======================================
 8) Tips
